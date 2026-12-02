@@ -21,7 +21,7 @@ TEAM = [
     {"name": "Valand Akshit", "enrollment": "enrollment": "25012251210007"},
     {"name": "Team Member 3", "enrollment": "enrollment": "25012251210006"},
     {"name": "Team Member 4", "enrollment": "enrollment": "24012250670909"},
-
+]
 PROGRAM = "Diploma in Automation & Robotics Engineering"
 COLLEGE = "Lok Jagruti Kendra University"
 CLASS_NAME = "Mech-Robo-3B"
