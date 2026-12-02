@@ -17,10 +17,10 @@ st.set_page_config(
 # TEAM DETAILS  (edit names / enrollment numbers here)
 # ------------------------------------------------------------------
 TEAM = [
-    {"name": "Lalluvadiya Jenil Sagarbhai", "enrollment": "25012251210001"},
-    {"name": "Valand Akshit", "enrollment": "enrollment": "25012251210007"},
-    {"name": "Team Member 3", "enrollment": "enrollment": "25012251210006"},
-    {"name": "Team Member 4", "enrollment": "enrollment": "24012250670909"},
+    {"name": "Lalluvadiya Jenil", "enrollment": "25012251210001"},
+    {"name": "Valand Akshit", "enrollment": "25012251210007"},
+    {"name": "Talsaniya Daksh", "enrollment": "25012251210006"},
+    {"name": "Shaikh Mohammed Jalis", "enrollment": "24012250670909"},
 ]
 PROGRAM = "Diploma in Automation & Robotics Engineering"
 COLLEGE = "Lok Jagruti Kendra University"
